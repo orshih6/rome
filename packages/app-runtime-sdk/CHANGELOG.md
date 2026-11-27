@@ -1,5 +1,43 @@
 # @rome-os/app-runtime
 
+## [0.12.0](https://github.com/orshih6/rome/compare/app-runtime-v0.11.6...app-runtime-v0.12.0) (2026-11-27)
+
+
+### ⚠ BREAKING CHANGES
+
+* **slack-app:** make the Slack app Rome's only Slack connection ([#2451](https://github.com/orshih6/rome/issues/2451))
+
+### Features
+
+* **agent:** open a session in a connection's chat with its latest messages ([#2445](https://github.com/orshih6/rome/issues/2445)) ([5798d32](https://github.com/orshih6/rome/commit/5798d329bb75b54369ed467b1d5bb9a7fb601868))
+* **app-runtime:** add a Markdown widget component ([#2316](https://github.com/orshih6/rome/issues/2316)) ([78f3467](https://github.com/orshih6/rome/commit/78f3467fab2793d11142b0c939c43cd43a02f34c))
+* **app-runtime:** add a test-only back door that keeps Inbox off the chief of staff's accounts ([#2312](https://github.com/orshih6/rome/issues/2312)) ([fc9e079](https://github.com/orshih6/rome/commit/fc9e0799c67e10267132c05720c5b4f03341493c))
+* **app-runtime:** agent cards gain usual ranges, bar charts, callouts, icons and links ([#2335](https://github.com/orshih6/rome/issues/2335)) ([f7827f2](https://github.com/orshih6/rome/commit/f7827f24c31b4142299ffa9d21cb655d660e2d57))
+* **app-runtime:** an app's card described as data can wait for an answer ([#2125](https://github.com/orshih6/rome/issues/2125)) ([db1fc76](https://github.com/orshih6/rome/commit/db1fc766c67cde539e4ab44ac4b6f38b62a029e8))
+* **app-runtime:** describe the ask-user card as data, with inputs and an answer ([#2068](https://github.com/orshih6/rome/issues/2068)) ([4d5c71a](https://github.com/orshih6/rome/commit/4d5c71a63d09e295f988c23c4946c296a4dcccb0))
+* **app-runtime:** let an action describe its chat card as data ([#2065](https://github.com/orshih6/rome/issues/2065)) ([dd9d29b](https://github.com/orshih6/rome/commit/dd9d29b2c9e94a04fd83f5725d4937b417ad30a4))
+* **app-runtime:** let an app list the chats and threads a connected account sees ([#2409](https://github.com/orshih6/rome/issues/2409)) ([7d709ee](https://github.com/orshih6/rome/commit/7d709ee7ac4f2c9e4ad453a4e2618e8196243a54))
+* **app-runtime:** let apps ask for the guardian's accounts ([#2794](https://github.com/orshih6/rome/issues/2794)) ([bad4e5a](https://github.com/orshih6/rome/commit/bad4e5aab16760b5d9e9673c46a13ce2c8031c98))
+* **app-runtime:** name who said each message an app's hook hears ([#2262](https://github.com/orshih6/rome/issues/2262)) ([3dea170](https://github.com/orshih6/rome/commit/3dea170796ffa88ccda4d8770827f290b9c4b65a))
+* **app-runtime:** read a Discord chat's history from Discord itself ([#2407](https://github.com/orshih6/rome/issues/2407)) ([390f6f9](https://github.com/orshih6/rome/commit/390f6f96e393cdc84a0fdfecea474f01460d6829))
+* **app-runtime:** record a chat settings change as a member's ([#2736](https://github.com/orshih6/rome/issues/2736)) ([37debce](https://github.com/orshih6/rome/commit/37debce25001a76c3913b28ea31536576a6ddaa8))
+* basic vault for guardian-entered secrets held by the signer ([#2239](https://github.com/orshih6/rome/issues/2239)) ([6a6fd88](https://github.com/orshih6/rome/commit/6a6fd88106f29f730fc607ade6d3de98a62e6121))
+* **concierge:** make a chat thread the reply chain, separate from tasks ([#2285](https://github.com/orshih6/rome/issues/2285)) ([a5bab5d](https://github.com/orshih6/rome/commit/a5bab5d6a354603ec23047ed6b6cd322a1ced0dc))
+* **connections:** add Rome's official Discord bot, and let a connection chat start tasks ([#2545](https://github.com/orshih6/rome/issues/2545)) ([40ffd99](https://github.com/orshih6/rome/commit/40ffd998b3ac8ae1b4cb9dbf8cab8ed20524dbd7))
+* **connections:** add Rome's own Slack app connection ([#2507](https://github.com/orshih6/rome/issues/2507)) ([93954ec](https://github.com/orshih6/rome/commit/93954ecd641e54c89aae58fc9dc74d0148b3cbab))
+* **connections:** grant apps bounded Feishu document reads ([#2113](https://github.com/orshih6/rome/issues/2113)) ([8c2f831](https://github.com/orshih6/rome/commit/8c2f831249066b1b0aaa6df6ebf179d0ab1a7acf))
+* **connector:** add Freshdesk to the connectable Composio toolkits ([#2375](https://github.com/orshih6/rome/issues/2375)) ([822172c](https://github.com/orshih6/rome/commit/822172c8ec40ed4a4fea909cea65792c2e824ec4))
+* **ios:** connect Calendar, synced and read and written live ([#2338](https://github.com/orshih6/rome/issues/2338)) ([4f888c2](https://github.com/orshih6/rome/commit/4f888c2bc8ac978553e513280de01387d9a15871))
+* **participation:** record every Discord and Feishu message, and decide the reply, bot and mention rules in the wake gate ([#2481](https://github.com/orshih6/rome/issues/2481)) ([2be0695](https://github.com/orshih6/rome/commit/2be0695231cd667c1c9fc908cbf77e5b8beaf0fa))
+* **slack-app:** make the Slack app Rome's only Slack connection ([#2451](https://github.com/orshih6/rome/issues/2451)) ([015f9ea](https://github.com/orshih6/rome/commit/015f9ea8d87f11fc473b834c1951c32899d16ab9))
+* **vault:** require a guardian PIN, checked by the signer, for grants and secret writes ([#2309](https://github.com/orshih6/rome/issues/2309)) ([fd79e29](https://github.com/orshih6/rome/commit/fd79e29e65dc1f909488cec0ebcccd8cf9785dab))
+
+
+### Bug Fixes
+
+* **app-runtime:** deprecate the sentinel log types ([#2788](https://github.com/orshih6/rome/issues/2788)) ([7341545](https://github.com/orshih6/rome/commit/7341545676775742fb86bc896bed898b6fa30c6c))
+* **core:** label a sender by their person and role ([#2795](https://github.com/orshih6/rome/issues/2795)) ([28aa8ec](https://github.com/orshih6/rome/commit/28aa8eca5beeb8fc35f0dabccc49c5c606a6a21d))
+
 ## [0.11.6](https://github.com/rome-os/rome/compare/app-runtime-v0.11.5...app-runtime-v0.11.6) (2026-11-19)
 
 

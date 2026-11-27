@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.14](https://github.com/orshih6/rome/compare/ui-v0.3.13...ui-v0.3.14) (2026-11-27)
+
+
+### Features
+
+* **app-runtime:** add a Markdown widget component ([#2316](https://github.com/orshih6/rome/issues/2316)) ([78f3467](https://github.com/orshih6/rome/commit/78f3467fab2793d11142b0c939c43cd43a02f34c))
+* **chats:** list what a chat's agent produced in an Outputs tab ([#2340](https://github.com/orshih6/rome/issues/2340)) ([62f0935](https://github.com/orshih6/rome/commit/62f0935023843368deea20c0f473444b354cd8cf))
+* **ui:** add compact sizing for inline card buttons ([#2398](https://github.com/orshih6/rome/issues/2398)) ([c55e597](https://github.com/orshih6/rome/commit/c55e597069aac10962f471e2b0161a07dcd8f371))
+* **ui:** add progressive blur to web chat chrome ([#2287](https://github.com/orshih6/rome/issues/2287)) ([f044239](https://github.com/orshih6/rome/commit/f044239cc9847cbe9191347d5ce38f4102007a12))
+* **ui:** leave Enter and Escape to an input method while it composes ([#2251](https://github.com/orshih6/rome/issues/2251)) ([4b73e01](https://github.com/orshih6/rome/commit/4b73e0121b9da641b60a0ab34537184916d0ac51))
+* **vault:** require a guardian PIN, checked by the signer, for grants and secret writes ([#2309](https://github.com/orshih6/rome/issues/2309)) ([fd79e29](https://github.com/orshih6/rome/commit/fd79e29e65dc1f909488cec0ebcccd8cf9785dab))
+* **web:** open Settings as a dialog over the current page ([#2026](https://github.com/orshih6/rome/issues/2026)) ([033fa18](https://github.com/orshih6/rome/commit/033fa1839e7a72fab18937686fa9c6da528bca3b))
+
+
+### Bug Fixes
+
+* **briefing:** use the shared Select for delivery and scout intervals ([#2393](https://github.com/orshih6/rome/issues/2393)) ([0fc4804](https://github.com/orshih6/rome/commit/0fc4804fb14e7b359833bc42327d673528d8536c))
+* **ui:** put chat action icons and agent names on the bubble edge ([#2526](https://github.com/orshih6/rome/issues/2526)) ([1648861](https://github.com/orshih6/rome/commit/1648861a8a13ecae6060591f5fab7a0cc359fa40))
+* **ui:** stop a long first cell from taking a Markdown table's width ([#2235](https://github.com/orshih6/rome/issues/2235)) ([1820656](https://github.com/orshih6/rome/commit/1820656c7068b12f8b897c62180a89741b4d8311))
+
 ## [0.3.13](https://github.com/rome-os/rome/compare/ui-v0.3.12...ui-v0.3.13) (2026-11-19)
 
 

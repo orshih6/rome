@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.5](https://github.com/orshih6/rome/compare/libs-v0.0.4...libs-v0.0.5) (2026-11-27)
+
+
+### Features
+
+* **lib:** let feature gate rules match on email ([#2213](https://github.com/orshih6/rome/issues/2213)) ([bee837e](https://github.com/orshih6/rome/commit/bee837e970d4f5733b17ec5e0b6acbb3774a2cf3))
+
+
+### Bug Fixes
+
+* **desktop:** sign in to a Rome shared with your account ([#2816](https://github.com/orshih6/rome/issues/2816)) ([13ebd17](https://github.com/orshih6/rome/commit/13ebd17e1f1ec4da1514a979dbd699fcc0880f5d))
+
 ## [0.0.4](https://github.com/rome-os/rome/compare/libs-v0.0.3...libs-v0.0.4) (2026-11-15)
 
 
